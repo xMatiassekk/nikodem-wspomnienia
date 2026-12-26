@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0206">
+  <meta name="description" content="Historia trzyletniej przyjaźni: od Majestic RP, przez wspólne akcje, po Tajemniczą Wyspę.">
+  <title>Nikodem — trzy lata wspólnej historii</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <div class="top-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="brand" aria-hidden="true">
+      <span class="brand__symbol">N<span>✦</span></span>
+      <span class="brand__text">ARCHIWUM<span>WSPÓLNEJ HISTORII</span></span>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__halo" aria-hidden="true">
+        <div class="hero__planet"></div>
+        <span class="hero__orbit hero__orbit--one"></span>
+        <span class="hero__orbit hero__orbit--two"></span>
+        <span class="hero__spark hero__spark--one">✦</span>
+        <span class="hero__spark hero__spark--two">✧</span>
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow"><span class="eyebrow__line"></span> ARCHIWUM NASZEJ ZNAJOMOŚCI · 03 LATA</p>
+        <h1 class="hero__question" id="hero-title">
+          <span>Czy chcesz</span>
+          <span>cofnąć się<br class="mobile-break"> w czasie</span>
+          <span>o <strong>3 lata?</strong></span>
+        </h1>
+        <p class="hero__description">Wróćmy do początku naszej historii na Majestic RP.</p>
+        <div class="hero__actions" id="hero-actions" aria-label="Wybierz odpowiedź">
+          <a class="button button--yes" href="historia.html"><span>Tak</span><span aria-hidden="true">↗</span></a>
+          <button class="button button--no" id="no-button" type="button" aria-label="Nie"><span>Nie</span><span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="hero__meta">
+        <span>MIEJSCE STARTU: MAJESTIC RP</span>
+        <span>CEL: 3 LATA WSTECZ</span>
+      </div>
+      <div class="hero__jump" aria-hidden="true">
+        <div class="hero__jump-tunnel"><span></span><span></span><span></span></div>
+        <span class="hero__jump-label">COFAMY CZAS · 03 LATA</span>
+      </div>
+    </section>
+    <div class="panic-overlay" id="panic-overlay" aria-hidden="true">
+      <span class="panic-overlay__index" id="panic-index"></span>
+      <p class="panic-overlay__message" id="panic-message" role="status" aria-live="assertive"></p>
+    </div>
+
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0206">
+  <meta name="description" content="Od wspólnych nagrywek do złotych tekstów i momentów z Nikodemem.">
+  <title>Po nagrywkach — Złote teksty</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="screen-transition">
+  <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="brand" aria-hidden="true">
+      <span class="brand__symbol">N<span>✦</span></span>
+      <span class="brand__text">ARCHIWUM<span>WSPÓLNEJ HISTORII</span></span>
+    </div>
+  </header>
+  <main class="transition-page">
+    <section class="transition-layout" aria-labelledby="transition-quotes-title">
+      <div class="transition-copy transition-copy--quote">
+        <p class="eyebrow"><span class="eyebrow__line"></span> ZOSTAWIAMY PLAN FILMOWY</p>
+        <p class="transition-copy__stamp">ARMIA BRACTWA <span>·</span> NAGRANIA ZAKOŃCZONE</p>
+        <h1 id="transition-quotes-title">„Ten tekst jest<br><em>przeruchany tak jak</em><br>ta twoja dziewczyna,<br><em>więc utkaj pizde.”</em></h1>
+        <p>Scenariusz odkładamy, mikrofon zostaje włączony. Czas na złote teksty i momenty z Nikodemem, do których chce się wracać.</p>
+      </div>
+      <div class="transition-route transition-route--quotes" role="group" aria-label="Przejście od nagrywek do złotych tekstów">
+        <div class="transition-node transition-node--archive">
+          <span class="transition-node__index">ROZDZIAŁ 06</span>
+          <strong>ARMIA BRACTWA</strong>
+          <small>ELITA · WŁASNA PRODUKCJA FIVEM</small>
+        </div>
+        <div class="transition-link" aria-hidden="true"><span>FADE OUT · MIC ON</span><b></b></div>
+        <div class="transition-node transition-node--record">
+          <span class="transition-node__index"><i></i> ROZDZIAŁ 07</span>
+          <strong>ZŁOTE TEKSTY</strong>
+          <small>AUDIO · MOMENTY Z NIKODEMEM</small>
+        </div>
+      </div>
+    </section>
+    <nav class="transition-controls" aria-label="Przejście między nagrywkami a cytatami">
+      <a class="transition-enter" href="cytaty.html"><span>DALEJ</span><strong>Dalej <i aria-hidden="true">→</i></strong></a>
+    </nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
